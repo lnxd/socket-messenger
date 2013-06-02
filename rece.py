@@ -1,5 +1,4 @@
 from socket import *
-from os import system as cmd
 from crypt import en as encrypt
 from crypt import de as decrypt
 
@@ -20,7 +19,8 @@ display="""
 virtual server, ver1.0
 """
 def display_temp():
-    cmd("clear")
+    from os import system as cmd
+    cmd("cls")
     print display
 
 
